@@ -29,10 +29,14 @@ export default function ManageBookingPage() {
   const [newTime, setNewTime] = useState<string | null>(null);
 
   const displayedAppointments = useMemo(() => {
-    if (!hydrated) return [];
-    if (query.trim()) return findAppointment(query);
-    return appointments;
-  }, [hydrated, query, appointments, findAppointment]);
+    if (!hydrated || !query.trim()) return [];
+    const q = query.trim().toLowerCase();
+    return appointments.filter(
+      (a) =>
+        a.bookingReference.toLowerCase() === q ||
+        a.clientPhone.toLowerCase() === q
+    );
+  }, [hydrated, query, appointments]);
 
   const handleCancel = (ref: string) => {
     if (cancelAppointment(ref)) {
@@ -74,7 +78,7 @@ export default function ManageBookingPage() {
             Manage Your Reservations
           </h1>
           <p className="text-white/60 text-sm sm:text-base">
-            Look up your booking by reference code (e.g. BK-1001), name, or phone number.
+            Enter your exact booking reference code (e.g. BK-1001) or phone number to view your reservation.
           </p>
         </div>
 
@@ -85,14 +89,20 @@ export default function ManageBookingPage() {
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search by reference (BK-1001), name, or phone..."
+            placeholder="Enter exact reference (BK-1001) or phone..."
             className="w-full pl-12 pr-4 py-3.5 rounded-2xl glass-panel border border-white/15 text-white placeholder:text-white/35 focus:outline-none focus:border-[#2F9C95] transition-colors text-sm"
           />
         </div>
 
         {/* Results */}
         <div className="space-y-4">
-          {displayedAppointments.length === 0 ? (
+          {!query.trim() ? (
+            <div className="glass-panel rounded-3xl p-10 text-center space-y-4">
+              <p className="text-white/60 text-sm">
+                For client privacy, reservations are hidden until you enter your booking reference or phone number above.
+              </p>
+            </div>
+          ) : displayedAppointments.length === 0 ? (
             <div className="glass-panel rounded-3xl p-10 text-center space-y-4">
               <p className="text-white/60">No matching reservations found.</p>
               <Link href="/booking">
