@@ -19,15 +19,15 @@ export function generateIcsFile(
   const icsContent = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//LESURE//Luxury Booking Engine//EN",
+    "PRODID:-//LEISURE//Luxury Booking Engine//EN",
     "BEGIN:VEVENT",
-    `UID:lesure-${appointment.bookingReference}@lesuresalon.com`,
+    `UID:LEISURE-${appointment.bookingReference}@LEISUREsalon.com`,
     `DTSTAMP:${formatDate(new Date())}`,
     `DTSTART:${formatDate(startDate)}`,
     `DTEND:${formatDate(endDate)}`,
-    `SUMMARY:LESURE Sanctuary — ${serviceNames}`,
+    `SUMMARY:LEISURE Sanctuary — ${serviceNames}`,
     `DESCRIPTION:Specialist: ${staff.name} (${staff.role}). Services: ${serviceNames}. Total: PKR ${appointment.totalPrice.toLocaleString()}. Ref: ${appointment.bookingReference}`,
-    `LOCATION:LESURE Flagship Sanctuary`,
+    `LOCATION:LEISURE Flagship Sanctuary`,
     "STATUS:CONFIRMED",
     "END:VEVENT",
     "END:VCALENDAR"
@@ -37,7 +37,7 @@ export function generateIcsFile(
   const url = window.URL.createObjectURL(blob);
   const link = document.createElement("a");
   link.href = url;
-  link.setAttribute("download", `LESURE-${appointment.bookingReference}.ics`);
+  link.setAttribute("download", `LEISURE-${appointment.bookingReference}.ics`);
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);

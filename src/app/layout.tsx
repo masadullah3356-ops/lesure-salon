@@ -4,9 +4,9 @@ import { BookingProvider } from "@/hooks/use-booking-store";
 import { ToastProvider } from "@/components/ui/toast";
 
 export const metadata: Metadata = {
-  title: "LESURE | Luxury Grooming & Bridal Sanctuary",
+  title: "LEISURE | Luxury Grooming & Bridal Sanctuary",
   description:
-    "Bespoke grooming, precision hair architecture, and luxury bridal rituals at LESURE Salon.",
+    "Bespoke grooming, precision hair architecture, and luxury bridal rituals at LEISURE Salon.",
 };
 
 export default function RootLayout({

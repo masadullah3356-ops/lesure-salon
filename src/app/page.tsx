@@ -153,14 +153,14 @@ export default function LandingPage() {
             Ready for Your Transformation?
           </h2>
           <p className="text-white/60 text-lg">
-            Select your treatments, choose your master specialist, and lock your slot in Pakistani Rupees (PKR) at LESURE.
+            Select your treatments, choose your master specialist, and lock your slot in Pakistani Rupees (PKR) at LEISURE.
           </p>
           <div className="pt-4">
             <Link
               className="px-8 py-4 rounded-full bg-gradient-to-r from-[#904C77] to-[#FC9E4F] text-white font-medium hover:brightness-110 transition-all shadow-xl shadow-[#904C77]/35 hover:scale-105 inline-block"
-              href="/booking"
+              href="/admin"
             >
-              Launch Interactive Booking Studio
+              Staff Admin Portal
             </Link>
           </div>
         </div>

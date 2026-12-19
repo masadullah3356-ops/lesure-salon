@@ -68,7 +68,7 @@ export function BookingSummaryBar({
           <div className="text-xs uppercase tracking-wider text-[#E0FBFC]/70 mb-1">
             Reservation Summary
           </div>
-          <h3 className="text-lg font-semibold text-white">Your LESURE Session</h3>
+          <h3 className="text-lg font-semibold text-white">Your LEISURE Session</h3>
         </div>
 
         <div className="space-y-2.5 max-h-48 overflow-y-auto pr-1">

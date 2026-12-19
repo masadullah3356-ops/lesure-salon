@@ -68,7 +68,7 @@ export default function ManageBookingPage() {
       <div className="max-w-4xl mx-auto pt-28 pb-20 px-4 sm:px-6 space-y-8">
         <div className="space-y-2">
           <span className="text-xs font-medium uppercase tracking-widest text-[#E0FBFC]">
-            LESURE Concierge Portal
+            LEISURE Concierge Portal
           </span>
           <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight">
             Manage Your Reservations

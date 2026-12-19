@@ -20,7 +20,7 @@ export function Navbar() {
           L
         </div>
         <span className="font-bold tracking-[0.22em] text-lg text-white uppercase">
-          LESURE
+          LEISURE
         </span>
       </Link>
 
@@ -46,6 +46,14 @@ export function Navbar() {
               {activeCount}
             </span>
           )}
+        </Link>
+        <Link
+          className={`hover:text-white transition-colors ${
+            pathname === "/admin" ? "text-white font-medium" : ""
+          }`}
+          href="/admin"
+        >
+          Staff Admin
         </Link>
       </div>
 

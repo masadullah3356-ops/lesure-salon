@@ -54,7 +54,7 @@ export const SERVICES: ServiceItem[] = [
   {
     id: "serv-6",
     category: "Signature Packages",
-    name: "The LESURE Flagship Ritual",
+    name: "The LEISURE Flagship Ritual",
     description: "Precision Hair Cut + Hot Razor Shave + Hydra-Glow Facial + Aromatherapy Spa Massage. The absolute ultimate reset.",
     durationMinutes: 150,
     bufferMinutes: 30,

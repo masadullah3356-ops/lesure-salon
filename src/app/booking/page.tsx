@@ -129,7 +129,7 @@ export default function BookingPage() {
               <div className="mb-8 space-y-6">
                 <div>
                   <span className="text-xs font-medium uppercase tracking-widest text-[#E0FBFC]">
-                    LESURE Booking Studio
+                    LEISURE Booking Studio
                   </span>
                   <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight mt-1">
                     Curate Your Sanctuary Session

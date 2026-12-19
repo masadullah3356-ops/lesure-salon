@@ -232,10 +232,10 @@ export function LeisureGrid() {
         {/* Refined Salon Header */}
         <div className="text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-medium tracking-widest uppercase bg-[#E0FBFC]/10 text-[#E0FBFC] border border-[#E0FBFC]/30">
-            LESURE Sanctuary
+            LEISURE Sanctuary
           </div>
           <h2 className="text-4xl sm:text-5xl font-semibold tracking-[0.22em] text-white uppercase">
-            LESURE
+            LEISURE
           </h2>
           <p className="text-white/65 max-w-xl mx-auto text-sm sm:text-base">
             Curated grooming and bridal sanctuaries crafted for effortless elegance.
